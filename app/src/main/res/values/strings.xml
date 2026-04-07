@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DIVERTART</string>
+    
+    <!-- Welcome Screen -->
+    <string name="loading">Cargando…</string>
+    
+    <!-- Categories -->
+    <string name="category_animals">Animales</string>
+    <string name="category_landscapes">Paisajes</string>
+    <string name="category_houses">Casas</string>
+    <string name="category_vehicles">Vehículos</string>
+    <string name="category_characters">Personajes</string>
+    <string name="category_nature">Naturaleza</string>
+    <string name="category_fantasy">Fantasía</string>
+    <string name="category_food">Comida</string>
+    
+    <!-- Drawing Tools -->
+    <string name="tool_brush">Pincel</string>
+    <string name="tool_eraser">Borrador</string>
+    <string name="tool_bucket">Cubo de mezcla</string>
+    <string name="tool_zoom_in">Acercar</string>
+    <string name="tool_zoom_out">Alejar</string>
+    <string name="tool_pan">Mover</string>
+    <string name="tool_undo">Deshacer</string>
+    <string name="tool_redo">Rehacer</string>
+    <string name="tool_save">Guardar</string>
+    <string name="tool_share">Compartir</string>
+    
+    <!-- Brush Types -->
+    <string name="brush_normal">Normal</string>
+    <string name="brush_glossy">Brillo</string>
+    <string name="brush_matte">Mate</string>
+    <string name="brush_glitter">Brillantina</string>
+    <string name="brush_sparkle">Destellos</string>
+    
+    <!-- Brush Sizes -->
+    <string name="size_small">Pequeño</string>
+    <string name="size_medium">Mediano</string>
+    <string name="size_large">Grande</string>
+    <string name="size_xlarge">Muy Grande</string>
+    
+    <!-- Messages -->
+    <string name="select_category">Selecciona una categoría</string>
+    <string name="select_template">Elige un dibujo</string>
+    <string name="bucket_empty">Cubo vacío</string>
+    <string name="bucket_fill">%1$d%% lleno</string>
+    <string name="drag_to_clean">Arrastra al grifo para limpiar</string>
+    <string name="drawing_saved">¡Dibujo guardado!</string>
+    <string name="version_text">v1.3.1</string>
+</resources>
