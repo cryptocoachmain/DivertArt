@@ -3,6 +3,11 @@
 ## Descripción
 DIVERTART es una aplicación Android diseñada para niños que permite colorear cientos de plantillas divertidas organizadas por categorías. La aplicación incluye herramientas avanzadas de dibujo, mezcla de colores, y controles de zoom/pan.
 
+## 🚀 Descarga
+Puedes descargar la última versión de la aplicación lista para instalar en tu dispositivo Android aquí:
+
+👉 **[Descargar DivertArt APK (v1.3.1)](https://raw.githubusercontent.com/cryptocoachmain/DivertArt/main/DivertArt_latest.apk)**
+
 ## Características Principales
 
 ### 🎨 Categorías de Plantillas
